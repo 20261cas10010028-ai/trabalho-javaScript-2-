@@ -1,0 +1,29 @@
+<script>
+
+function soma(a, b) {
+  return a + b;
+}
+
+function subtracao(a, b) {
+  return a - b;
+}
+
+function multiplicacao(a, b) {
+  return a * b;
+}
+
+function executarOperacao(a, b, operacao) {
+  return operacao(a, b);
+}
+
+let a = prompt("Digite o primeiro número:");
+a = Number(a);
+
+let b = prompt("Digite o segundo número:");
+b = Number(b);
+
+console.log(`Soma: ${executarOperacao(a, b, soma)}`);
+console.log(`Subtração: ${executarOperacao(a, b, subtracao)}`);
+console.log(`Multiplicação: ${executarOperacao(a, b, multiplicacao)}`);
+
+</script>

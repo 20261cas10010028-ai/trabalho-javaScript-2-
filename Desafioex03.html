@@ -1,0 +1,17 @@
+<script>
+
+function criarSaudacao(saudacaoBase) {
+  return function (nome) {
+    return `${saudacaoBase}, ${nome}!`;
+  };
+}
+
+let bomDia = criarSaudacao("Bom dia");
+
+let nomeDigitado = prompt("Digite o nome:");
+
+let resultado = bomDia(nomeDigitado);
+
+console.log(resultado);
+
+</script>

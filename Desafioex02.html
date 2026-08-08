@@ -1,0 +1,15 @@
+<script>
+
+function filtrarPares(numeros) {
+  return numeros.filter((numero) => numero % 2 == 0);
+}
+
+let entrada = prompt("Digite números separados por vírgula (ex: 1,2,3,4,5):");
+
+let lista = entrada.split(",").map((valor) => Number(valor));
+
+let pares = filtrarPares(lista);
+
+console.log(pares);
+
+</script>

@@ -1,0 +1,18 @@
+
+<script>
+
+let total = 100; // variável GLOBAL
+
+function adicionar(valor) {
+  let total = 0; 
+
+  total = total + valor;
+
+  console.log("Dentro da função, total (local) é: " + total);
+}
+
+adicionar(5);
+
+console.log("Fora da função, total (global) continua: " + total);
+
+</script>
